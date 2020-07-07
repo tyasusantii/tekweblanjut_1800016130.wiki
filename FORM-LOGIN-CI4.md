@@ -17,4 +17,6 @@ Langkah - langkah dalam pengerjaan Form Login dengan CodeIgniter4:
 
 - Lalu, bikin databases di localhost/phpmyadmin
 
+![image](https://user-images.githubusercontent.com/62322069/86799649-6038fc80-c09c-11ea-818c-11da1dcdf34a.png)
 
+- Kemudian, 
