@@ -32,3 +32,5 @@ Langkah - langkah dalam pengerjaan Form Login dengan CodeIgniter4:
 - Selanjutnya, 
 
 ![image](https://user-images.githubusercontent.com/62322069/86801886-adb66900-c09e-11ea-9995-9f0950d267ac.png)
+
+![image](https://user-images.githubusercontent.com/62322069/86802106-ddfe0780-c09e-11ea-85ec-89a16b5ef466.png)
