@@ -101,7 +101,7 @@ Langkah - langkah untuk membuat Form Login dengan CodeIgniter4:
 
 ![image](https://user-images.githubusercontent.com/62322069/86901472-d8540080-c136-11ea-97a9-c9a8a414cd0a.png)
 
-- Setelah Login kembali sesuai dengan data Mail Dan Password yang dibuat pada database berhasil menuju halaman HOME. Lalu juga bisa klik Logout untuk kembali pada tampilan sebelumnya
+- Setelah Login kembali sesuai dengan data email dan password yang dibuat pada database berhasil menuju halaman HOME. Lalu juga bisa klik Logout untuk kembali pada tampilan sebelumnya
 
 ![image](https://user-images.githubusercontent.com/62322069/86901492-e30e9580-c136-11ea-9f10-8cf28b12fc06.png)
 
@@ -119,8 +119,8 @@ Langkah - langkah untuk membuat Form Login dengan CodeIgniter4:
 
 ![image](https://user-images.githubusercontent.com/62322069/86901675-2406aa00-c137-11ea-8ba2-a0a69ba0587f.png)
 
-![image](https://user-images.githubusercontent.com/62322069/86901829-544e4880-c137-11ea-9e97-ef1bf1e1bd16.png)
-
 - Terakhir, untuk memastikan apakah project yang kita buat sudah berhasil push ke github klik code
+
+![image](https://user-images.githubusercontent.com/62322069/86901829-544e4880-c137-11ea-9e97-ef1bf1e1bd16.png)
 
 ![image](https://user-images.githubusercontent.com/62322069/86901855-5f08dd80-c137-11ea-9fab-50a2817d3074.png)
