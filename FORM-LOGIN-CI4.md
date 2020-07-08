@@ -73,4 +73,32 @@ Langkah - langkah dalam pengerjaan Form Login dengan CodeIgniter4:
 
 ![image](https://user-images.githubusercontent.com/62322069/86900336-6af3a000-c135-11ea-8af7-bc99140327d1.png)
 
-- Setelah itu
+- Setelah itu,
+
+![image](https://user-images.githubusercontent.com/62322069/86900641-c6be2900-c135-11ea-96df-6a2c1b98aa54.png)
+
+![image](https://user-images.githubusercontent.com/62322069/86901303-a2af1780-c136-11ea-97c7-d4f311cc9620.png)
+
+![image](https://user-images.githubusercontent.com/62322069/86901366-b8244180-c136-11ea-8294-343703fea680.png)
+
+![image](https://user-images.githubusercontent.com/62322069/86901438-cd996b80-c136-11ea-9c2c-8ed22687bc2f.png)
+
+![image](https://user-images.githubusercontent.com/62322069/86901472-d8540080-c136-11ea-97a9-c9a8a414cd0a.png)
+
+![image](https://user-images.githubusercontent.com/62322069/86901492-e30e9580-c136-11ea-9f10-8cf28b12fc06.png)
+
+![image](https://user-images.githubusercontent.com/62322069/86901523-f02b8480-c136-11ea-8a37-bf165cd78178.png)
+
+![image](https://user-images.githubusercontent.com/62322069/86901557-fb7eb000-c136-11ea-9345-561826d61937.png)
+
+![image](https://user-images.githubusercontent.com/62322069/86901586-06394500-c137-11ea-9346-32c4a4ee4e61.png)
+
+![image](https://user-images.githubusercontent.com/62322069/86901621-0fc2ad00-c137-11ea-8d16-137efa30da41.png)
+
+![image](https://user-images.githubusercontent.com/62322069/86901643-19e4ab80-c137-11ea-82e7-f9e0be5c26c0.png)
+
+![image](https://user-images.githubusercontent.com/62322069/86901675-2406aa00-c137-11ea-8ba2-a0a69ba0587f.png)
+
+![image](https://user-images.githubusercontent.com/62322069/86901829-544e4880-c137-11ea-9e97-ef1bf1e1bd16.png)
+
+![image](https://user-images.githubusercontent.com/62322069/86901855-5f08dd80-c137-11ea-9fab-50a2817d3074.png)
