@@ -47,17 +47,13 @@ Langkah - langkah untuk membuat Form Login dengan CodeIgniter4:
 
 ![image](https://user-images.githubusercontent.com/62322069/86801659-78118000-c09e-11ea-8f10-ad31d4371977.png)
 
-- Dan, koding Login.php untuk mengarahkan pengguna ke home page dengan mengisi email dan password dengan benar, jika ada ketidak sesuaian dengan data di database makan akan tampil peringatannya
+- Dan, koding Login.php untuk mengarahkan pengguna ke home page dengan mengisi email dan password dengan benar, jika ada ketidak sesuaian dengan data di database maka akan tampil peringatannya
 
 ![image](https://user-images.githubusercontent.com/62322069/86801344-19e49d00-c09e-11ea-9143-68c25057ca52.png)
 
 ![image](https://user-images.githubusercontent.com/62322069/86801500-44365a80-c09e-11ea-93d3-287ce5f2aaeb.png)
 
-- Maka
-
-![image](https://user-images.githubusercontent.com/62322069/86802711-7c8a6880-c09f-11ea-8c9f-717b31bdf20e.png)
-
-- Selanjutnya,
+- Selanjutnya, koding Database.php untuk menghubungkan database ke form
 
 ![image](https://user-images.githubusercontent.com/62322069/86802903-af346100-c09f-11ea-82db-232f9d47fdd3.png)
 
@@ -66,6 +62,10 @@ Langkah - langkah untuk membuat Form Login dengan CodeIgniter4:
 ![image](https://user-images.githubusercontent.com/62322069/86803246-00dceb80-c0a0-11ea-8db9-9a0297df7482.png)
 
 ![image](https://user-images.githubusercontent.com/62322069/86803399-25d15e80-c0a0-11ea-919d-8c8f0b6e87d6.png)
+
+- Setelah itu, koding M_user.php untuk menghubungkan data pengguna yang sudah terdaftar di database ke form
+
+![image](https://user-images.githubusercontent.com/62322069/86802711-7c8a6880-c09f-11ea-8c9f-717b31bdf20e.png)
 
 - Kemudian, 
 
