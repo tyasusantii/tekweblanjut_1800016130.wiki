@@ -89,15 +89,19 @@ Langkah - langkah untuk membuat Form Login dengan CodeIgniter4:
 
 ![image](https://user-images.githubusercontent.com/62322069/86901303-a2af1780-c136-11ea-97c7-d4f311cc9620.png)
 
-- Saya Login Dengan Mail Yang Saya Buat Di Database Tapi Saya Salahin Passwordnya
+- Selanjutnya, test Login dengan data yang di buat pada database menggunakan password yang beda
 
 ![image](https://user-images.githubusercontent.com/62322069/86901366-b8244180-c136-11ea-8294-343703fea680.png)
 
-- Dan Muncul Tampilan Seperti Ini
+- Lalu, muncul tampilan penjelasan seperti gambar berikut
 
 ![image](https://user-images.githubusercontent.com/62322069/86901438-cd996b80-c136-11ea-9c2c-8ed22687bc2f.png)
 
+- Kemudian, test Login dengan data yang di buat pada database menggunakan password yang benar
+
 ![image](https://user-images.githubusercontent.com/62322069/86901472-d8540080-c136-11ea-97a9-c9a8a414cd0a.png)
+
+- Setelah Login kembali sesuai dengan data Mail Dan Password yang dibuat pada database berhasil menuju halaman HOME. Lalu juga bisa klik Logout untuk kembali pada tampilan sebelumnya
 
 ![image](https://user-images.githubusercontent.com/62322069/86901492-e30e9580-c136-11ea-9f10-8cf28b12fc06.png)
 
