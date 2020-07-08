@@ -2,10 +2,11 @@ Nama : Tia Susanti
 
 NIM  : 1800016130
 
+Kelas Tekweb Labjut : C
+
 Kelas Praktikum : Tekweb Lanjut C
 
 Langkah - langkah untuk membuat Form Login dengan CodeIgniter4:
-
 
 - Pertama, download souce CodeIgniter 4 di https://github.com/CodeIgniter4/framework/releases/latest dan Extract file. Letakkan di document root web yang akan dibuat (misal:htdocs di XAMPP) dan rename folder tersebut ketik dengan login_form
 
@@ -119,7 +120,7 @@ Langkah - langkah untuk membuat Form Login dengan CodeIgniter4:
 
 ![image](https://user-images.githubusercontent.com/62322069/86901675-2406aa00-c137-11ea-8ba2-a0a69ba0587f.png)
 
-- Terakhir, untuk memastikan apakah project yang kita buat sudah berhasil push ke github klik code
+- Terakhir, untuk memastikan apakah project yang kita buat sudah berhasil push ke github klik Code
 
 ![image](https://user-images.githubusercontent.com/62322069/86901829-544e4880-c137-11ea-9e97-ef1bf1e1bd16.png)
 
