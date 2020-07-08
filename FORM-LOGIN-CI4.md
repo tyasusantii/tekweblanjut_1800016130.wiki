@@ -53,7 +53,7 @@ Langkah - langkah dalam pengerjaan Form Login dengan CodeIgniter4:
 
 ![image](https://user-images.githubusercontent.com/62322069/86802711-7c8a6880-c09f-11ea-8c9f-717b31bdf20e.png)
 
-- Terakhir,
+- Selanjutnya,
 
 ![image](https://user-images.githubusercontent.com/62322069/86802903-af346100-c09f-11ea-82db-232f9d47fdd3.png)
 
@@ -62,3 +62,15 @@ Langkah - langkah dalam pengerjaan Form Login dengan CodeIgniter4:
 ![image](https://user-images.githubusercontent.com/62322069/86803246-00dceb80-c0a0-11ea-8db9-9a0297df7482.png)
 
 ![image](https://user-images.githubusercontent.com/62322069/86803399-25d15e80-c0a0-11ea-919d-8c8f0b6e87d6.png)
+
+- Kemudian, 
+
+![image](https://user-images.githubusercontent.com/62322069/86900220-43043c80-c135-11ea-997b-1fed153fa285.png)
+
+![image](https://user-images.githubusercontent.com/62322069/86900282-531c1c00-c135-11ea-9c85-a8d210d46592.png)
+
+![image](https://user-images.githubusercontent.com/62322069/86900306-5e6f4780-c135-11ea-9407-699bb148405d.png)
+
+![image](https://user-images.githubusercontent.com/62322069/86900336-6af3a000-c135-11ea-8af7-bc99140327d1.png)
+
+- Setelah itu
