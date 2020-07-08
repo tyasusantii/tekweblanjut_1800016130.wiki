@@ -15,7 +15,7 @@ Langkah - langkah untuk membuat Form Login dengan CodeIgniter4:
 
 ![image](https://user-images.githubusercontent.com/62322069/86797639-1c44f800-c09a-11ea-9355-e474e6ab1318.png)
 
-- Lalu, bikin databases di localhost/phpmyadmin
+- Kemudian, bikin database di localhost/phpmyadmin
 
 ![image](https://user-images.githubusercontent.com/62322069/86899120-c91f8380-c133-11ea-911b-be092c02860a.png)
 
@@ -27,7 +27,7 @@ Langkah - langkah untuk membuat Form Login dengan CodeIgniter4:
 
 ![image](https://user-images.githubusercontent.com/62322069/86799649-6038fc80-c09c-11ea-818c-11da1dcdf34a.png)
 
-- Kemudian, 
+- Setelah itu, 
 
 ![image](https://user-images.githubusercontent.com/62322069/86801344-19e49d00-c09e-11ea-9143-68c25057ca52.png)
 
