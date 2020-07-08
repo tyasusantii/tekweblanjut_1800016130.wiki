@@ -37,15 +37,15 @@ Langkah - langkah untuk membuat Form Login dengan CodeIgniter4:
 
 - Dan, koding user_form.php untuk halaman form login
 
-![image](https://user-images.githubusercontent.com/62322069/86801659-78118000-c09e-11ea-8f10-ad31d4371977.png)
-
-- Selanjutnya, 
-
 ![image](https://user-images.githubusercontent.com/62322069/86801886-adb66900-c09e-11ea-9995-9f0950d267ac.png)
 
 ![image](https://user-images.githubusercontent.com/62322069/86802106-ddfe0780-c09e-11ea-85ec-89a16b5ef466.png)
 
 ![image](https://user-images.githubusercontent.com/62322069/86802278-0e45a600-c09f-11ea-8e7e-6265be24e465.png)
+
+- Selanjutnya, 
+
+![image](https://user-images.githubusercontent.com/62322069/86801659-78118000-c09e-11ea-8f10-ad31d4371977.png)
 
 - Dan, 
 
