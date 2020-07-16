@@ -74,9 +74,7 @@ Langkah - langkah untuk membuat Form Login dengan CodeIgniter4:
 
 - Selanjutnya, buka cmd di tempat yang sama dan ketikkan php spark serve untuk memastikan instalasi Codeigniter berhasil
 
-![image](https://user-images.githubusercontent.com/62322069/86900282-531c1c00-c135-11ea-9c85-a8d210d46592.png)
-
-![image](https://user-images.githubusercontent.com/62322069/86900306-5e6f4780-c135-11ea-9407-699bb148405d.png)
+![image](https://user-images.githubusercontent.com/62322069/87681941-7421e400-c7a9-11ea-8bac-5cc6d19dba58.png)
 
 - Dan, untuk membuka di browser ketik http://localhost:8080 
 
@@ -106,7 +104,7 @@ Langkah - langkah untuk membuat Form Login dengan CodeIgniter4:
 
 ![image](https://user-images.githubusercontent.com/62322069/86901492-e30e9580-c136-11ea-9f10-8cf28b12fc06.png)
 
-- Dan, jangan lupa push ke git hub seperti gambar di bawah
+- Dan, jangan lupa push ke github  dengan langkah-langkah seperti gambar di bawah
 
 ![image](https://user-images.githubusercontent.com/62322069/86901523-f02b8480-c136-11ea-8a37-bf165cd78178.png)
 
