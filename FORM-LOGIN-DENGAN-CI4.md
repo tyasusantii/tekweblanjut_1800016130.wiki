@@ -2,7 +2,7 @@ Nama : Tia Susanti
 
 NIM  : 1800016130
 
-Kelas Tekweb Labjut : C
+Kelas Tekweb Lanjut : C
 
 Kelas Praktikum : Tekweb Lanjut C
 
